@@ -1,10 +1,6 @@
-Welcome to the hipot.framework wiki!
-
-Немного соберу тут примеров
-
-Парсинг товаров
-
-`// test limits
+`if (0)  // goods update
+{
+	// test limits
 	$totalPages = TotisUaParserUtils::GetCountPagerFromList( str_replace('#POROG#', 0, $urlToDetailLinks) );
 
 	$porog = [0, $totalPages['totalSkip']];
@@ -46,4 +42,5 @@ Welcome to the hipot.framework wiki!
 			}
 		}
 	}
-	echo 'goods done' . PHP_EOL;`
+	echo 'goods done' . PHP_EOL;
+}`
