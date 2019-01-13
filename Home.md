@@ -1,4 +1,5 @@
-`if (0)  // goods update
+`
+if (0)  // goods update
 {
 	// test limits
 	$totalPages = TotisUaParserUtils::GetCountPagerFromList( str_replace('#POROG#', 0, $urlToDetailLinks) );
