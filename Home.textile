@@ -1,8 +1,8 @@
 ## Пример парсинга сайта с сохранением товаров в ифноблоки
 
-`
-if (0)  // goods update
-{
+<pre><code>
+// goods update
+
 	// test limits
 	$totalPages = TotisUaParserUtils::GetCountPagerFromList( str_replace('#POROG#', 0, $urlToDetailLinks) );
 
@@ -46,4 +46,5 @@ if (0)  // goods update
 		}
 	}
 	echo 'goods done' . PHP_EOL;
-}`
+
+</code></pre>
